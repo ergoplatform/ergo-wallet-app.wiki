@@ -1,1 +1,13 @@
-wip
+Ergo Wallet for Android implements EIP19 Cold wallet functionality.
+
+That means that you can use the wallet app on a device without internet access to sign transactions prepared by a device with internet access, but without knowledge of any secrets.
+
+Steps to use the cold wallet:
+
+* Prepare a cold device without internet access (no WiFi set up, flight mode)
+* Sideload the Android wallet app
+* Create a new wallet
+* On your daily device: Add the wallet you've created in read-only mode
+* Start sending funds from your daily device. It will guide you through the steps.
+
+See the demonstration video.
