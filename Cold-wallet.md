@@ -10,4 +10,4 @@ Steps to use the cold wallet:
 * On your daily device: Add the wallet you've created in read-only mode
 * Start sending funds from your daily device. It will guide you through the steps.
 
-See the demonstration video.
+See the demonstration video: https://youtu.be/maau3TDC19k
