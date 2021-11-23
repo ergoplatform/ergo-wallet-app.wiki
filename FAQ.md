@@ -2,7 +2,7 @@ Welcome to FAQ list of Ergo Wallet Android!
 
 #### I restored my Yoroi wallet, but Android does not show my full balance
 
-For the moment, Android wallet only uses the main address of your wallet while Yoroi can use and see more addresses (you see a list on the receive screen of Yoroi). As a workaround, you can add the addresses as read-only wallets until the [enhancement issue](https://github.com/MrStahlfelge/ergo-wallet-android/issues/10) is implemented.
+You need to derive more addresses. This can be done in the wallet configuration -> addresses. Derive 10 addresses, most probably the balance matches. If not, derive another 10.
 
 #### I forgot my spending password
 
