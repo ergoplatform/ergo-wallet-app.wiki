@@ -1,4 +1,4 @@
-Ergo Wallet for Android implements EIP19 Cold wallet functionality.
+Ergo Wallet App implements EIP19 Cold wallet functionality.
 
 That means that you can use the wallet app on a device without internet access to sign transactions prepared by a device with internet access, but without knowledge of any secrets.
 
@@ -13,3 +13,6 @@ Steps to use the cold wallet:
 See the demonstration video: https://youtu.be/maau3TDC19k
 
 You have an old Android device, but it's running an older version of Android than needed to run Ergo Wallet App? [Check out if you can flash LineageOS 14.0 or higher](https://wiki.lineageos.org/devices/).
+
+From version 1.5 on, you can also use iOS devices for cold wallets. However, keep in mind that you are not able to sideload apps on 
+iDevices and therefore not able to update the app if needed.
