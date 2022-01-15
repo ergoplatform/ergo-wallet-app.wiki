@@ -1,4 +1,4 @@
-Ergo Wallet App implements EIP19 Cold wallet functionality.
+Ergo Wallet App implements [EIP-0019 Cold Wallet](https://github.com/ergoplatform/eips/blob/master/eip-0019.md) functionality.
 
 That means that you can use the wallet app on a device without internet access to sign transactions prepared by a device with internet access, but without knowledge of any secrets.
 
