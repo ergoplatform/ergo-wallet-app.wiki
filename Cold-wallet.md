@@ -5,7 +5,7 @@ That means that you can use the wallet app on a device without internet access t
 Steps to use the cold wallet:
 
 * Prepare a cold device without internet access (no WiFi set up, flight mode)
-* Sideload the Android wallet app
+* Recommended to sideload the wallet app on Android. On iOS, you need to install through app store and activate offline mode afterwards (not possible with TestFlight version).
 * Create a new wallet
 * On your daily device: Add the wallet you've created in read-only mode
 * Start sending funds from your daily device. It will guide you through the steps.
