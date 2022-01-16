@@ -16,3 +16,5 @@ You have an old Android device, but it's running an older version of Android tha
 
 From version 1.5 on, you can also use iOS devices for cold wallets. However, keep in mind that you are not able to sideload apps on 
 iDevices and therefore not able to update the app if needed.
+
+Version 1.4 and versions 1.5 up use a different QR code interchange format and can't work together. Make sure to use the same version on all devices.
