@@ -1,6 +1,6 @@
-Welcome to FAQ list of Ergo Wallet Android!
+Welcome to FAQ list of Ergo Wallet App!
 
-#### I restored my Yoroi wallet, but Android does not show my full balance
+#### I restored my Yoroi wallet, but app does not show my full balance
 
 You need to derive more addresses. This can be done in the wallet configuration -> addresses. Derive 10 addresses, most probably the balance matches. If not, derive another 10.
 
