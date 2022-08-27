@@ -10,7 +10,7 @@ Steps to use the cold wallet:
 * On your daily device: Add the wallet you've created in read-only mode
 * Start sending funds from your daily device. It will guide you through the steps.
 
-See the demonstration video: https://youtu.be/maau3TDC19k
+See the [demonstration video](https://youtu.be/maau3TDC19k) or [tutorial video](https://youtu.be/7q3Jq_OvhKY)
 
 ### Good to know
 * You have an old Android device, but it's running an older version of Android than needed to run Ergo Wallet App? [Check out if you can flash LineageOS 14.0 or higher](https://wiki.lineageos.org/devices/).
